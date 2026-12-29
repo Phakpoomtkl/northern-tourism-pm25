@@ -1,0 +1,97 @@
+{
+  "plan_sha256": "3c6fff3ec93f1f05c99ef63f512e2f52d846e39b1f939bee7e6de83d02800a48",
+  "plan": {
+    "run_id": "expanding_window_v1",
+    "status": "locked_before_scoring",
+    "input_file": "data_processed/integration/tourism_features.csv",
+    "input_sha256": "a62073f2dbec85edb1f6aef983a8ce2c76e832168639f68055070e3ecda0fbb8",
+    "objective": "Compare the predictive value of lagged PM2.5 with otherwise identical ordinary least squares models.",
+    "evaluation_type": "Retrospective rolling one-month-ahead feature updates; fixed model within each validation year and within final test.",
+    "availability_assumption": "Observed prior-month visitor and PM2.5 values in the current data vintage are assumed available before predicting the target month. Historical publication dates have not been verified. This is not a live forecasting claim.",
+    "categories": {
+      "province": [
+        "เชียงใหม่",
+        "เชียงราย",
+        "ลำปาง",
+        "แม่ฮ่องสอน"
+      ],
+      "month": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    "features_A": [
+      "province",
+      "month",
+      "visitors_lag1",
+      "visitors_lag12"
+    ],
+    "features_B": [
+      "province",
+      "month",
+      "visitors_lag1",
+      "visitors_lag12",
+      "pm25_lag1"
+    ],
+    "target": "visitors_total",
+    "baseline": "SeasonalNaive: prediction = visitors_lag12; no fitting",
+    "estimator": "sklearn.linear_model.LinearRegression(fit_intercept=True)",
+    "encoding": "One-hot province and month with predeclared domain categories, drop first category, error on unknown category. No scaling, imputation, feature selection or regularization.",
+    "row_policy": "Common complete cases for A, B and SeasonalNaive in both train and evaluation. No row deletion before computing calendar lags.",
+    "metrics": [
+      "MAE",
+      "RMSE"
+    ],
+    "prediction_postprocessing": "None. Keep and count negative predictions; do not round or clip.",
+    "folds": [
+      {
+        "name": "validation_2567",
+        "train_end": "2023-12",
+        "validation_start": "2024-01",
+        "validation_end": "2024-12",
+        "expected_train_rows": 95,
+        "expected_validation_rows": 48
+      },
+      {
+        "name": "validation_2568",
+        "train_end": "2024-12",
+        "validation_start": "2025-01",
+        "validation_end": "2025-12",
+        "expected_train_rows": 143,
+        "expected_validation_rows": 48
+      }
+    ],
+    "final_train_end": "2025-12",
+    "expected_final_train_rows": 191,
+    "test_start": "2026-01",
+    "test_end": "2026-07",
+    "expected_test_rows": 28,
+    "test_policy": "Report both fixed A and B plus SeasonalNaive. Never select features, missing-value policy or postprocessing using test scores. Test months' observed targets may enter the following month's lag features under the stated one-month-ahead availability assumption. Test targets never enter model fitting.",
+    "limitations": [
+      "Missing tourism in 2564 eliminates 2565 rows requiring lag12.",
+      "Training includes COVID-affected 2563 and is not a continuous multi-year sample.",
+      "Provinces in one month are not independent time observations.",
+      "Current revised vintages may contain information unavailable at the historical forecast date.",
+      "Final test covers seven months, not a complete seasonal year.",
+      "Results measure predictive value, not the causal effect of PM2.5."
+    ]
+  },
+  "versions": {
+    "python": "3.12.4",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scikit_learn": "1.4.2",
+    "joblib": "1.4.2",
+    "matplotlib": "3.8.4"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "plan_sha256": "3c6fff3ec93f1f05c99ef63f512e2f52d846e39b1f939bee7e6de83d02800a48",
+  "input_sha256": "a62073f2dbec85edb1f6aef983a8ce2c76e832168639f68055070e3ecda0fbb8",
+  "test_rows": 28,
+  "models": [
+    "A",
+    "B"
+  ],
+  "training_performed_in_test_script": false,
+  "fixed_prediction_policy": "None. Keep and count negative predictions; do not round or clip."
+}

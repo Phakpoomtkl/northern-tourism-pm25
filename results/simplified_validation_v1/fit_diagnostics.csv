@@ -1,0 +1,5 @@
+﻿stage,model,train_rows,design_columns_including_intercept,design_rank
+validation_2567,A2,95,5,5
+validation_2567,B2,95,6,6
+validation_2568,A2,143,5,5
+validation_2568,B2,143,6,6

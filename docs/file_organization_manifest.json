@@ -1,0 +1,344 @@
+{
+  "status": "complete",
+  "files": [
+    {
+      "old": "PM2.5-2561.xlsx",
+      "new": "data_raw/pm25/PM2.5-2561.xlsx",
+      "sha256_before": "e3f91af25fff49857d1d50aec575c78f7bce382892df3e4d8129e4fb552a3582",
+      "sha256_after": "e3f91af25fff49857d1d50aec575c78f7bce382892df3e4d8129e4fb552a3582"
+    },
+    {
+      "old": "PM2.5-2562.xlsx",
+      "new": "data_raw/pm25/PM2.5-2562.xlsx",
+      "sha256_before": "6882af4874b04e813425fc64062d9a0afe1ab0f1c717c17ba40094833be19947",
+      "sha256_after": "6882af4874b04e813425fc64062d9a0afe1ab0f1c717c17ba40094833be19947"
+    },
+    {
+      "old": "PM2.5-2563.xlsx",
+      "new": "data_raw/pm25/PM2.5-2563.xlsx",
+      "sha256_before": "57cdfaabab258a0f9e06672d4280ced0b7c9631903f589d7324e11a3fdc9b79a",
+      "sha256_after": "57cdfaabab258a0f9e06672d4280ced0b7c9631903f589d7324e11a3fdc9b79a"
+    },
+    {
+      "old": "PM2.5-2564.xlsx",
+      "new": "data_raw/pm25/PM2.5-2564.xlsx",
+      "sha256_before": "8068d7c42a804643255e5c13b91643b92c9b8996d3fc1d91b5649fc2ec68dae6",
+      "sha256_after": "8068d7c42a804643255e5c13b91643b92c9b8996d3fc1d91b5649fc2ec68dae6"
+    },
+    {
+      "old": "PM2.5-2565.xlsx",
+      "new": "data_raw/pm25/PM2.5-2565.xlsx",
+      "sha256_before": "b2fad2b9ad7de526c0e70dce3c56fe3a74edb167f545104111dc1c86e313cac9",
+      "sha256_after": "b2fad2b9ad7de526c0e70dce3c56fe3a74edb167f545104111dc1c86e313cac9"
+    },
+    {
+      "old": "PM2.5-2566.xlsx",
+      "new": "data_raw/pm25/PM2.5-2566.xlsx",
+      "sha256_before": "97f4424a755137814aae554fbecfc460e5eb4c3619181078b28725c70a8aa7ea",
+      "sha256_after": "97f4424a755137814aae554fbecfc460e5eb4c3619181078b28725c70a8aa7ea"
+    },
+    {
+      "old": "PM2.5-2567.xlsx",
+      "new": "data_raw/pm25/PM2.5-2567.xlsx",
+      "sha256_before": "9e6c8d59f06e935976ac3fa9eef282d1e2f14cfb33455111be689ecbd943446c",
+      "sha256_after": "9e6c8d59f06e935976ac3fa9eef282d1e2f14cfb33455111be689ecbd943446c"
+    },
+    {
+      "old": "PM2.5-2568.xlsx",
+      "new": "data_raw/pm25/PM2.5-2568.xlsx",
+      "sha256_before": "215c8f93379cab670c6a4e7cc750909817d6b2594159766481f6cbcefa4c6180",
+      "sha256_after": "215c8f93379cab670c6a4e7cc750909817d6b2594159766481f6cbcefa4c6180"
+    },
+    {
+      "old": "PM2.5-2569.xlsx",
+      "new": "data_raw/pm25/PM2.5-2569.xlsx",
+      "sha256_before": "d73f4aa4b414039121c631754a2bb29771ff8816bf7f23f91c9eadd6bddbcd50",
+      "sha256_after": "d73f4aa4b414039121c631754a2bb29771ff8816bf7f23f91c9eadd6bddbcd50"
+    },
+    {
+      "old": "tourism-2563.xlsx",
+      "new": "data_raw/tourism/tourism-2563.xlsx",
+      "sha256_before": "f6296dc299d91286c7824cb2e5a67b75eafde99c1da7cc510747a04df79cf43e",
+      "sha256_after": "f6296dc299d91286c7824cb2e5a67b75eafde99c1da7cc510747a04df79cf43e"
+    },
+    {
+      "old": "tourism-2566.xlsx",
+      "new": "data_raw/tourism/tourism-2566.xlsx",
+      "sha256_before": "01ef829d9372764f9cd3ca80f443c14c0cd09374ec2b4722fff5469dae194ed3",
+      "sha256_after": "01ef829d9372764f9cd3ca80f443c14c0cd09374ec2b4722fff5469dae194ed3"
+    },
+    {
+      "old": "tourism-2567.xlsx",
+      "new": "data_raw/tourism/tourism-2567.xlsx",
+      "sha256_before": "30bdf37280547060bf73e46b37dcdb1690c5d1a7b05e730864b2f0ad064830f1",
+      "sha256_after": "30bdf37280547060bf73e46b37dcdb1690c5d1a7b05e730864b2f0ad064830f1"
+    },
+    {
+      "old": "tourism-2568.xlsx",
+      "new": "data_raw/tourism/tourism-2568.xlsx",
+      "sha256_before": "1bb38d9d64c094bb0ec59b3f6bdb4abd2974cc01bad80ee2131c49e9754dd0df",
+      "sha256_after": "1bb38d9d64c094bb0ec59b3f6bdb4abd2974cc01bad80ee2131c49e9754dd0df"
+    },
+    {
+      "old": "tourism-2569.xlsx",
+      "new": "data_raw/tourism/tourism-2569.xlsx",
+      "sha256_before": "864461f35d86986e3040b936d6a707d1c13148a0322140d75e4adc90c05deca4",
+      "sha256_after": "864461f35d86986e3040b936d6a707d1c13148a0322140d75e4adc90c05deca4"
+    },
+    {
+      "old": "data_processed/pm25_daily_2562.csv",
+      "new": "data_processed/pm25/pm25_daily_2562.csv",
+      "sha256_before": "d87e7bca15aa42f9a376626703b753c862d22d55bb0b239006c19d2aa038f705",
+      "sha256_after": "d87e7bca15aa42f9a376626703b753c862d22d55bb0b239006c19d2aa038f705"
+    },
+    {
+      "old": "data_processed/pm25_daily_2563.csv",
+      "new": "data_processed/pm25/pm25_daily_2563.csv",
+      "sha256_before": "d228a78783f62380a205db0bf9d585bdab990bfa4887d3e6122d95643050cb03",
+      "sha256_after": "d228a78783f62380a205db0bf9d585bdab990bfa4887d3e6122d95643050cb03"
+    },
+    {
+      "old": "data_processed/pm25_daily_2565.csv",
+      "new": "data_processed/pm25/pm25_daily_2565.csv",
+      "sha256_before": "6a1e92ff78eefc28dd819ade0cbc6c7593fbe3c5026a4acac8d2555e6337b41e",
+      "sha256_after": "6a1e92ff78eefc28dd819ade0cbc6c7593fbe3c5026a4acac8d2555e6337b41e"
+    },
+    {
+      "old": "data_processed/pm25_daily_2566.csv",
+      "new": "data_processed/pm25/pm25_daily_2566.csv",
+      "sha256_before": "bbe20926ccead880f863d4f6b5cc02a3771175b29b8377f58f6fa9e3e9119bc6",
+      "sha256_after": "bbe20926ccead880f863d4f6b5cc02a3771175b29b8377f58f6fa9e3e9119bc6"
+    },
+    {
+      "old": "data_processed/pm25_daily_2567.csv",
+      "new": "data_processed/pm25/pm25_daily_2567.csv",
+      "sha256_before": "3c0bafb9b7c112696737daaa8133e5d2618d6e27fce26a56ef857b892ea0ab3a",
+      "sha256_after": "3c0bafb9b7c112696737daaa8133e5d2618d6e27fce26a56ef857b892ea0ab3a"
+    },
+    {
+      "old": "data_processed/pm25_daily_2568.csv",
+      "new": "data_processed/pm25/pm25_daily_2568.csv",
+      "sha256_before": "831f64aa40b4da1019755df4d4180ee125020168be67be3d439a6a7e4e293943",
+      "sha256_after": "831f64aa40b4da1019755df4d4180ee125020168be67be3d439a6a7e4e293943"
+    },
+    {
+      "old": "data_processed/pm25_daily_2569.csv",
+      "new": "data_processed/pm25/pm25_daily_2569.csv",
+      "sha256_before": "b865ba76ce24f566bfdc5b63a0994090dce1a82f9f8dbc3e962feb8ce6bcd51d",
+      "sha256_after": "b865ba76ce24f566bfdc5b63a0994090dce1a82f9f8dbc3e962feb8ce6bcd51d"
+    },
+    {
+      "old": "data_processed/pm25_monthly_2562.csv",
+      "new": "data_processed/pm25/pm25_monthly_2562.csv",
+      "sha256_before": "9eb1cc9d9a32cbcfc7b709b5414fdace17b61f282843a64fad004028af0ed0a7",
+      "sha256_after": "9eb1cc9d9a32cbcfc7b709b5414fdace17b61f282843a64fad004028af0ed0a7"
+    },
+    {
+      "old": "data_processed/pm25_monthly_2563.csv",
+      "new": "data_processed/pm25/pm25_monthly_2563.csv",
+      "sha256_before": "3580167ba999b9e97e199b1d55eee09619e06f90fb0f489104567f3c657a85db",
+      "sha256_after": "3580167ba999b9e97e199b1d55eee09619e06f90fb0f489104567f3c657a85db"
+    },
+    {
+      "old": "data_processed/pm25_monthly_2565.csv",
+      "new": "data_processed/pm25/pm25_monthly_2565.csv",
+      "sha256_before": "3c57cf305d4053e158a253f8491c95140949c535837fdb979ea7ca53e4b511e6",
+      "sha256_after": "3c57cf305d4053e158a253f8491c95140949c535837fdb979ea7ca53e4b511e6"
+    },
+    {
+      "old": "data_processed/pm25_monthly_2566.csv",
+      "new": "data_processed/pm25/pm25_monthly_2566.csv",
+      "sha256_before": "4266fbdc0a41a84dfdfd9d1d9b438abca07b88732381cfd3ab439b3b93422601",
+      "sha256_after": "4266fbdc0a41a84dfdfd9d1d9b438abca07b88732381cfd3ab439b3b93422601"
+    },
+    {
+      "old": "data_processed/pm25_monthly_2567.csv",
+      "new": "data_processed/pm25/pm25_monthly_2567.csv",
+      "sha256_before": "1520cacbcf222426588bbd853f7ac7ba951c236ffa02dbb14364e8c7b15ea4d2",
+      "sha256_after": "1520cacbcf222426588bbd853f7ac7ba951c236ffa02dbb14364e8c7b15ea4d2"
+    },
+    {
+      "old": "data_processed/pm25_monthly_2568.csv",
+      "new": "data_processed/pm25/pm25_monthly_2568.csv",
+      "sha256_before": "dac3780b1f4639a482b569a119af9f4376ac07d8dddd8abb3abbab57acd9ef0c",
+      "sha256_after": "dac3780b1f4639a482b569a119af9f4376ac07d8dddd8abb3abbab57acd9ef0c"
+    },
+    {
+      "old": "data_processed/pm25_monthly_2569.csv",
+      "new": "data_processed/pm25/pm25_monthly_2569.csv",
+      "sha256_before": "e330ed59e4b8043cc0ec5e4b0c244237265da28f3c8452297bdca560320379cc",
+      "sha256_after": "e330ed59e4b8043cc0ec5e4b0c244237265da28f3c8452297bdca560320379cc"
+    },
+    {
+      "old": "data_processed/pm25_monthly_all.csv",
+      "new": "data_processed/pm25/pm25_monthly_all.csv",
+      "sha256_before": "0582b5c00bc029d828c5adddace4fc99bddb55b5d3518589b4df3179555af7ee",
+      "sha256_after": "0582b5c00bc029d828c5adddace4fc99bddb55b5d3518589b4df3179555af7ee"
+    },
+    {
+      "old": "data_processed/tourism_comparison_2567.csv",
+      "new": "data_processed/checks/tourism_comparison_2567.csv",
+      "sha256_before": "4f5c937da6ee1793c4f0de8e24f0173ac9b020d709ebb82c02c7266b37550474",
+      "sha256_after": "4f5c937da6ee1793c4f0de8e24f0173ac9b020d709ebb82c02c7266b37550474"
+    },
+    {
+      "old": "data_processed/tourism_comparison_2568.csv",
+      "new": "data_processed/checks/tourism_comparison_2568.csv",
+      "sha256_before": "608117dc80a1ba2301f9c22968714f13c529968f9fba72dae033814e19d28c9e",
+      "sha256_after": "608117dc80a1ba2301f9c22968714f13c529968f9fba72dae033814e19d28c9e"
+    },
+    {
+      "old": "data_processed/tourism_monthly_2562_2563.csv",
+      "new": "data_processed/tourism/tourism_monthly_2562_2563.csv",
+      "sha256_before": "9e681847d680ac43e2f781e1670a04d5fc1bdc696e698ff4264d166db6465df8",
+      "sha256_after": "9e681847d680ac43e2f781e1670a04d5fc1bdc696e698ff4264d166db6465df8"
+    },
+    {
+      "old": "data_processed/tourism_monthly_2565.csv",
+      "new": "data_processed/tourism/tourism_monthly_2565.csv",
+      "sha256_before": "1712d12e4a111c174ae2409cbbb3f35f26dccacdcbc2f9c6cafc538a5e78334b",
+      "sha256_after": "1712d12e4a111c174ae2409cbbb3f35f26dccacdcbc2f9c6cafc538a5e78334b"
+    },
+    {
+      "old": "data_processed/tourism_monthly_2566_2567.csv",
+      "new": "data_processed/tourism/tourism_monthly_2566_2567.csv",
+      "sha256_before": "2fea55d735c2f173e104c999edc3e1d190611c2cd72639c3f845fa5eef00f98c",
+      "sha256_after": "2fea55d735c2f173e104c999edc3e1d190611c2cd72639c3f845fa5eef00f98c"
+    },
+    {
+      "old": "data_processed/tourism_monthly_2568.csv",
+      "new": "data_processed/tourism/tourism_monthly_2568.csv",
+      "sha256_before": "73e06fb258780c5e941189e87f7518a0a51807606f1f3ec7ebfca3b19fdbaca1",
+      "sha256_after": "73e06fb258780c5e941189e87f7518a0a51807606f1f3ec7ebfca3b19fdbaca1"
+    },
+    {
+      "old": "data_processed/tourism_monthly_2569.csv",
+      "new": "data_processed/tourism/tourism_monthly_2569.csv",
+      "sha256_before": "f41b92c1d5f59e866df215693310bad782670dd733bd2de1dc3580cd81dc7640",
+      "sha256_after": "f41b92c1d5f59e866df215693310bad782670dd733bd2de1dc3580cd81dc7640"
+    },
+    {
+      "old": "data_processed/tourism_monthly_all.csv",
+      "new": "data_processed/tourism/tourism_monthly_all.csv",
+      "sha256_before": "f9e47a3a6ea9faefb5f501196114e2b502d27110eb78cf63770b02e8111155b4",
+      "sha256_after": "f9e47a3a6ea9faefb5f501196114e2b502d27110eb78cf63770b02e8111155b4"
+    },
+    {
+      "old": "data_processed/tourism_monthly_calendar.csv",
+      "new": "data_processed/integration/tourism_monthly_calendar.csv",
+      "sha256_before": "5158c6b63a9c0144f8cf33cdffbadd7370c787577ac6d60a71d0330e00fcc91d",
+      "sha256_after": "5158c6b63a9c0144f8cf33cdffbadd7370c787577ac6d60a71d0330e00fcc91d"
+    },
+    {
+      "old": "data_processed/tourism_reconciliation_2566_2567.csv",
+      "new": "data_processed/checks/tourism_reconciliation_2566_2567.csv",
+      "sha256_before": "29efaaee3ea9cdbc732e63966d232143e86e4668197a3ea64805c934a91c0094",
+      "sha256_after": "29efaaee3ea9cdbc732e63966d232143e86e4668197a3ea64805c934a91c0094"
+    },
+    {
+      "old": "data_processed/tourism_reconciliation_2567_2568.csv",
+      "new": "data_processed/checks/tourism_reconciliation_2567_2568.csv",
+      "sha256_before": "5f2fad7b9fce4d87beb77338c62ab1050b455031660acf7e292df4a7a669b240",
+      "sha256_after": "5f2fad7b9fce4d87beb77338c62ab1050b455031660acf7e292df4a7a669b240"
+    },
+    {
+      "old": "data_processed/tourism_reconciliation_2568_2569.csv",
+      "new": "data_processed/checks/tourism_reconciliation_2568_2569.csv",
+      "sha256_before": "643ba34c5cb249ebc6865ff1a38b041165191ca0ecaf46e8e79361d71aacb28d",
+      "sha256_after": "643ba34c5cb249ebc6865ff1a38b041165191ca0ecaf46e8e79361d71aacb28d"
+    },
+    {
+      "old": "pm25_2562.ipynb",
+      "new": "notebooks/pm25/pm25_2562.ipynb",
+      "sha256_before": "dceb2f7d54f59938e7cdc52d5d76b84d48ed86c43073b6f162c3bb74ce5abc5c",
+      "sha256_after": "8e28846bfe13f9303f224b25f575a71b0688984c4710fb3d5a29d3c48c52f84f"
+    },
+    {
+      "old": "pm25_2563.ipynb",
+      "new": "notebooks/pm25/pm25_2563.ipynb",
+      "sha256_before": "926867245fdbc0f11b2937f3d49a8647e91cca6bb20fd96aed406ca7ef23b877",
+      "sha256_after": "8fd198ae07fb0abbec5fd435e23de4a6284e3a73feec25d2df6c39bd8a506898"
+    },
+    {
+      "old": "pm25_2565.ipynb",
+      "new": "notebooks/pm25/pm25_2565.ipynb",
+      "sha256_before": "637da019969997fb19c705e5645398a34290af6efde6ac205605434812b0625e",
+      "sha256_after": "3265b4ba6f7f521b22c2bd2fb0e4db0676de547feea8977628362666ccf95ce1"
+    },
+    {
+      "old": "pm25_2566.ipynb",
+      "new": "notebooks/pm25/pm25_2566.ipynb",
+      "sha256_before": "72f118d71a7228fce55e2888b4ec84a8df28520cdc478ce7d6fa0534afcc9cac",
+      "sha256_after": "e875df1dc5994427bc03f484907204412506907e8f397d3d3d6c0e246a5b562a"
+    },
+    {
+      "old": "pm25_2567.ipynb",
+      "new": "notebooks/pm25/pm25_2567.ipynb",
+      "sha256_before": "e0026e536b9c193c78ceaf0430aad1a64bf3f8210ee50b23a6792fa6f7632ea4",
+      "sha256_after": "51e358ef93b920b52f543a98ef3e6446ad51de0fc639a23808e8cdf0694605a6"
+    },
+    {
+      "old": "pm25_2568.ipynb",
+      "new": "notebooks/pm25/pm25_2568.ipynb",
+      "sha256_before": "cb6169aa76f2d620b98d5a7a70edb43f407aa88514187412388f956d3b89eb71",
+      "sha256_after": "ae0d0b1f15fefaa029585cb303dc97a237b2ef2649b0d151bb70f047d6805dce"
+    },
+    {
+      "old": "pm25_2569.ipynb",
+      "new": "notebooks/pm25/pm25_2569.ipynb",
+      "sha256_before": "c8c19c778350d0a26d1149e85ee704afb7f199a06cbe06302b6600254c8f7ac9",
+      "sha256_after": "2846a155e57ed6a696cda28b0e33bc67f3708fa265afad61898c196418b36e28"
+    },
+    {
+      "old": "pm25_monthly_7year.ipynb",
+      "new": "notebooks/pm25/pm25_monthly_7year.ipynb",
+      "sha256_before": "613cebcde10bf53b3895f6969c09494d33b32a94e8fd28cb964114378eff5974",
+      "sha256_after": "9c118bd2c675dd10be6d2c19df82bb5675e57c64cf6bb15126a1be2193ad9fe3"
+    },
+    {
+      "old": "tourism_2563.ipynb",
+      "new": "notebooks/tourism/tourism_2563.ipynb",
+      "sha256_before": "18638cfd6f5daab40d5a68ee8f5ca9a078548adddae429ab1a5a93d7f63025e4",
+      "sha256_after": "72447c8ecd6974c3a8edb2d509a50751562dcbbfb286c2fbedff1a4582b4f160"
+    },
+    {
+      "old": "tourism_2566.ipynb",
+      "new": "notebooks/tourism/tourism_2566.ipynb",
+      "sha256_before": "2d5fce34c2a40264b2dc9db30d2e039842d8583761fd48f80c9e685f93718b83",
+      "sha256_after": "efbabd0fee4114de8e471b4fd37963d806c82cd6611f6caa446e0db525d9fe77"
+    },
+    {
+      "old": "tourism_2567.ipynb",
+      "new": "notebooks/tourism/tourism_2567.ipynb",
+      "sha256_before": "f38696a07bf47e8dd582201755c25416d29f2732a941d3ba340703e4621798cb",
+      "sha256_after": "727d30803ee1f9f6bd6dbead6fb731f57895f9cb8fa08bc6cf726c57610d2c15"
+    },
+    {
+      "old": "tourism_2568.ipynb",
+      "new": "notebooks/tourism/tourism_2568.ipynb",
+      "sha256_before": "5aac021375d5b64424f106a15a159ff13abd2fd4e68daa87f76a34de35a48d30",
+      "sha256_after": "35f6b814aabfe07f0f1d159971d0ca1ff98ec3be9688edc31057d9147502ddf4"
+    },
+    {
+      "old": "tourism_2569.ipynb",
+      "new": "notebooks/tourism/tourism_2569.ipynb",
+      "sha256_before": "40d0214fe27f997ef67ae66a8365d42fe8a228d8efcffdbbf78ba5cb34c0e52d",
+      "sha256_after": "8f3edfbd9e3350933ae75b3a81c1617cb37cc1f54e30c727a715366e2a7c1051"
+    },
+    {
+      "old": "tourism_monthly_all.ipynb",
+      "new": "notebooks/integration/tourism_monthly_all.ipynb",
+      "sha256_before": "592271682e271313fd92a336a4ca571169cec31e26b8d39b555b2712b2f39bd3",
+      "sha256_after": "32c3d0b385f5063a307379c4536063917a206860f2a56acbdcc633a9ed872506"
+    },
+    {
+      "old": "tourism_monthly_calendar.ipynb",
+      "new": "notebooks/integration/tourism_monthly_calendar.ipynb",
+      "sha256_before": "8889a7075f3568a9abafa8f2a194a3cddc91a0d760ba9c583d559b5bb5234eec",
+      "sha256_after": "84b2f956cf34ec746f4824192a126b66ff00b9522a1956d808ed6b9004d6dc5a"
+    }
+  ],
+  "notebook_adjustments": [
+    "pm25_2569.ipynb: เปลี่ยนหัวข้อที่อยู่ในช่องโค้ดเป็น Markdown"
+  ]
+}

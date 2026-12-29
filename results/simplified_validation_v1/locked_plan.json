@@ -1,0 +1,57 @@
+{
+  "plan_sha256": "3645aa215f4a2dc7dc21a8bc5bf2fbfb9d179e129f5b8940164cfa560ffe8498",
+  "plan": {
+    "run_id": "simplified_validation_v1",
+    "status": "exploratory_after_original_test_was_seen",
+    "input_file": "data_processed/integration/tourism_features.csv",
+    "input_sha256": "a62073f2dbec85edb1f6aef983a8ce2c76e832168639f68055070e3ecda0fbb8",
+    "original_validation_predictions": "results/expanding_window_v1/validation_predictions.csv",
+    "original_validation_sha256": "b106784dba56430994ba3eac25aff92743f26af3e8deec3ebb8ae1d53c261c0d",
+    "features_A2": [
+      "province",
+      "visitors_lag12"
+    ],
+    "features_B2": [
+      "province",
+      "visitors_lag12",
+      "pm25_lag1"
+    ],
+    "estimator": "Ordinary least squares LinearRegression(fit_intercept=True)",
+    "encoding": "One-hot province with Chiang Mai as reference; no month columns, lag1, scaling, imputation, regularization or clipping.",
+    "row_policy": "Keep exactly the original common complete-case training and validation rows, including the original lag1 availability requirement, although A2/B2 do not use lag1. This isolates feature-set changes from sample changes.",
+    "folds": [
+      {
+        "name": "validation_2567",
+        "train_end": "2023-12",
+        "validation_start": "2024-01",
+        "validation_end": "2024-12",
+        "expected_train_rows": 95,
+        "expected_validation_rows": 48
+      },
+      {
+        "name": "validation_2568",
+        "train_end": "2024-12",
+        "validation_start": "2025-01",
+        "validation_end": "2025-12",
+        "expected_train_rows": 143,
+        "expected_validation_rows": 48
+      }
+    ],
+    "metrics": [
+      "MAE",
+      "RMSE"
+    ],
+    "evaluation_scope": "Validation only. No refitting on all development data, no new final models, no scoring or prediction of 2569 Test.",
+    "comparison": "A, B, A2, B2 and SeasonalNaive on identical 96 validation province-months; pooled RMSE recomputed from row-level errors.",
+    "availability_assumption": "Same retrospective current-vintage availability assumption as original experiment; publication dates not verified.",
+    "interpretation": "Exploratory sensitivity analysis after original test results were seen. These reused validation results are not an independent confirmation of a new selected model. Original test metrics must not be presented as test metrics of A2/B2."
+  },
+  "versions": {
+    "python": "3.12.4",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scikit_learn": "1.4.2",
+    "joblib": "1.4.2",
+    "matplotlib": "3.8.4"
+  }
+}
